@@ -1,3 +1,5 @@
+# `documentCSS.app`
+
 ![output](https://user-images.githubusercontent.com/990216/29772186-31451452-8bbd-11e7-85a7-49eb746fa6be.gif)
 
 Hey, `documentCSS.app` stable now, at least on my system.
