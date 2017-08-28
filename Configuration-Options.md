@@ -8,7 +8,7 @@ For the next dialog, click "Cancel" to opt into using `bit-docs.dest`:
 
 <img src="https://user-images.githubusercontent.com/990216/29795347-75109522-8c11-11e7-990c-34c73947dea7.png" width="50%">
 
-This will pull the value of `dest` dynamically if you edit `package.json` to change the value of `dest`.
+`documentCSS.app` will pull the value of `dest` dynamically, so if you edit `package.json` to change the value of `dest`, that will be detected.
 
 For the final dialog, leave the default value "generate" for the `npm run <command>`:
 
