@@ -23,3 +23,5 @@ If you point that to a directory that doesn't exist, it will copy the starter pr
 Once everything has finished downloading, the 404 will go away and the app will look like:
 
 ![full app loaded](https://user-images.githubusercontent.com/990216/29771037-7af98700-8bb7-11e7-9f2d-949bbdd9f59f.png)
+
+Future releases will auto-update in the background, so you only need to download `documentCSS.app` once, and it will update automatically in the future. ♻️ 
