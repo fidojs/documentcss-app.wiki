@@ -46,6 +46,10 @@ Once you've installed and opened the app, a dialog box will appear:
 
 If you point that to a directory that doesn't exist, it will copy the starter project over to that location. Since you don't have any fido/bit-docs Live Style Guides, let it copy over the default project to your desktop (`~/Desktop/livestyleguide`).
 
+Find out about what you should choose for the other dialogs here:
+
+https://github.com/fidojs/documentcss-app/wiki/Configuration-Options#new-project
+
 ![full app](https://user-images.githubusercontent.com/990216/29770992-3ed3d3b6-8bb7-11e7-9bca-b19fe6361293.png)
 
 Once everything has finished downloading, the 404 will go away and the app will look like:
