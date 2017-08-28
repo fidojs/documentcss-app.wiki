@@ -18,7 +18,7 @@ For the final dialog, leave the default value "generate" for the `npm run <comma
 
 First, `git clone` the CanJS repository to your `~/Desktop`:
 
-<img src="https://user-images.githubusercontent.com/990216/29795502-24d144fc-8c12-11e7-995e-0752d4164178.png" width="50%">
+<img src="https://user-images.githubusercontent.com/990216/29795502-24d144fc-8c12-11e7-995e-0752d4164178.png" width="75%">
 
 Then point the first dialog of the `documentCSS.app` there:
 
