@@ -54,7 +54,7 @@ Once you've gotten through all the initial dialogs, you will be presented with t
 
 ![full app](https://user-images.githubusercontent.com/990216/29770992-3ed3d3b6-8bb7-11e7-9bca-b19fe6361293.png)
 
-Once everything has finished downloading, the 404 will go away and the app will look like:
+When everything has finished downloading, the 404 will go away and the app will look like:
 
 ![full app loaded](https://user-images.githubusercontent.com/990216/29771037-7af98700-8bb7-11e7-9f2d-949bbdd9f59f.png)
 
