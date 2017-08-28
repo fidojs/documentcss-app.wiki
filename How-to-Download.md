@@ -10,7 +10,7 @@ You can download `documentCSS.app` here:
 
 https://github.com/fidojs/documentcss-app/releases
 
-When you download `documentCSS-0.2.0.dmg`, you will have to right-click and select "Open" to tell Gatekeeper that you understand it's from an unlicensed developer, but you still want to open.
+When you download `documentCSS-0.2.0.dmg`, you will have to right-click and select "Open" to tell Gatekeeper that you understand it's from an unlicensed developer, and that you really do want to open the application.
 
 Once you've installed the app, when you open it a dialog box will appear:
 
