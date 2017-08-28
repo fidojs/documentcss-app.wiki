@@ -14,6 +14,10 @@ Please give `documentCSS.app` a download, and report bugs.
 
 **Download here**: https://github.com/fidojs/documentcss-app/releases
 
+Or build it from source:
+
+https://github.com/fidojs/documentcss-app#quick-start
+
 ## Jumping Through the Install Hoops
 
 If you get hit with:
