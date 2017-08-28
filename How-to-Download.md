@@ -8,15 +8,13 @@ For the app to work, you need to have Node and npm installed and on your path.
 You can verify this by running `node --version` and `npm --version`.
 If you need to install Node, go to the Node downloads page:
 https://nodejs.org/en/download/
-(That download includes npm.)
+(that download includes npm).
 
 Please give `documentCSS.app` a download, and report bugs.
 
 **Download here**: https://github.com/fidojs/documentcss-app/releases
 
-Or build it from source:
-
-https://github.com/fidojs/documentcss-app#quick-start
+Or build it from source: https://github.com/fidojs/documentcss-app#quick-start
 
 ## Jumping Through the Install Hoops
 
