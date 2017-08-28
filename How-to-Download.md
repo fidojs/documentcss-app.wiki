@@ -14,7 +14,7 @@ You can download `documentCSS.app` here:
 
 https://github.com/fidojs/documentcss-app/releases
 
-## Jumping Through Install Hoops
+## Jumping Through the Install Hoops
 
 If you get hit with:
 
