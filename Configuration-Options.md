@@ -24,7 +24,7 @@ Then point the first dialog of the `documentCSS.app` there:
 
 <img src="https://user-images.githubusercontent.com/990216/29795226-eee26250-8c10-11e7-843d-f15094efd587.png" width="50%">
 
-For the next dialog, clear the input field so it is blank:
+For the next dialog, clear the input field so it is blank and hit OK:
 
 <img src="https://user-images.githubusercontent.com/990216/29795574-6e6f1274-8c12-11e7-9db7-f6288a15574b.png" width="50%">
 
