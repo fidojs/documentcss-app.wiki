@@ -44,11 +44,13 @@ Once you've installed and opened the app, a dialog box will appear:
 
 <img src="https://user-images.githubusercontent.com/990216/29770993-3ed6fcf8-8bb7-11e7-9bbc-01428cb846ba.png" width="50%">
 
-If you point that to a directory that doesn't exist, it will copy the starter project over to that location. Since you don't have any fido/bit-docs Live Style Guides, let it copy over the default project to your desktop (`~/Desktop/livestyleguide`).
+If you point that to a directory that doesn't exist, it will copy the starter project over to that location. Let it copy over the default project to your desktop (`~/Desktop/livestyleguide`).
 
-Find out about what you should choose for the other dialogs here:
+There will be more dialogs after this one. Find out what you should choose for them here:
 
 https://github.com/fidojs/documentcss-app/wiki/Configuration-Options#new-project
+
+Once you've gotten through all the initial dialogs, you will be presented with the app:
 
 ![full app](https://user-images.githubusercontent.com/990216/29770992-3ed3d3b6-8bb7-11e7-9bca-b19fe6361293.png)
 
