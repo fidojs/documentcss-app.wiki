@@ -10,7 +10,7 @@ If you need to install Node, go to the Node downloads page:
 https://nodejs.org/en/download/
 (That download includes npm.)
 
-You can download `documentCSS.app` here:
+Please give `documentCSS.app` a download, and report bugs.
 
 **Download here**: https://github.com/fidojs/documentcss-app/releases
 
