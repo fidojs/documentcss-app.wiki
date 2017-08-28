@@ -14,6 +14,12 @@ https://github.com/fidojs/documentcss-app/releases
 
 When you download `documentCSS-0.2.0.dmg`, you will have to right-click and select "Open" to tell Gatekeeper that you understand it's from an unlicensed developer, and that you really do want to open the application.
 
+![image](https://user-images.githubusercontent.com/990216/29772348-03b73c8a-8bbe-11e7-973c-28cf2da5ffc9.png)
+![image](https://user-images.githubusercontent.com/990216/29772307-d8b4121a-8bbd-11e7-9076-e166c61ed16d.png)
+![image](https://user-images.githubusercontent.com/990216/29772366-155896fa-8bbe-11e7-8ea2-2e3b9ca4d24d.png)
+![image](https://user-images.githubusercontent.com/990216/29772378-22aa7f6c-8bbe-11e7-9f6e-82d9c95ff2cb.png)
+![image](https://user-images.githubusercontent.com/990216/29772398-3b6dca72-8bbe-11e7-90e6-89e7cd2b9dd6.png)
+
 Once you've installed the app, and you open it, a dialog box will appear:
 
 ![dialog](https://user-images.githubusercontent.com/990216/29770993-3ed6fcf8-8bb7-11e7-9bbc-01428cb846ba.png)
