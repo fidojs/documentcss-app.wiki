@@ -12,17 +12,31 @@ You can download `documentCSS.app` here:
 
 https://github.com/fidojs/documentcss-app/releases
 
-When you download `documentCSS-0.2.0.dmg`, you will have to right-click and select "Open" to tell Gatekeeper that you understand it's from an unlicensed developer, and that you really do want to open the application.
+## Jumping Through Install Hoops
 
-![image](https://user-images.githubusercontent.com/990216/29772348-03b73c8a-8bbe-11e7-973c-28cf2da5ffc9.png)
-![image](https://user-images.githubusercontent.com/990216/29772307-d8b4121a-8bbd-11e7-9076-e166c61ed16d.png)
-![image](https://user-images.githubusercontent.com/990216/29772366-155896fa-8bbe-11e7-8ea2-2e3b9ca4d24d.png)
-![image](https://user-images.githubusercontent.com/990216/29772378-22aa7f6c-8bbe-11e7-9f6e-82d9c95ff2cb.png)
-![image](https://user-images.githubusercontent.com/990216/29772398-3b6dca72-8bbe-11e7-90e6-89e7cd2b9dd6.png)
+If you get hit with:
 
-Once you've installed the app, and you open it, a dialog box will appear:
+<img src="https://user-images.githubusercontent.com/990216/29772348-03b73c8a-8bbe-11e7-973c-28cf2da5ffc9.png" width="50%">
 
-![dialog](https://user-images.githubusercontent.com/990216/29770993-3ed6fcf8-8bb7-11e7-9bbc-01428cb846ba.png)
+When you download `documentCSS-0.2.0.dmg`, you will have to right-click and select "Open" to tell Gatekeeper that you understand it's from an unidentified developer, and that you really do want to open the application.
+
+<img src="https://user-images.githubusercontent.com/990216/29772307-d8b4121a-8bbd-11e7-9076-e166c61ed16d.png" width="50%">
+
+Click "Open" for unidentified developer.
+
+<img src="https://user-images.githubusercontent.com/990216/29772366-155896fa-8bbe-11e7-8ea2-2e3b9ca4d24d.png" width="50%">
+
+Drag `documentCSS.app` to the `Applications` folder.
+
+<img src="https://user-images.githubusercontent.com/990216/29772378-22aa7f6c-8bbe-11e7-9f6e-82d9c95ff2cb.png" width="50%">
+
+When you open `documentCSS.app` for the first time, you will get one last nag. Click "Open".
+
+<img src="https://user-images.githubusercontent.com/990216/29772398-3b6dca72-8bbe-11e7-90e6-89e7cd2b9dd6.png" width="50%">
+
+Once you've installed opened the app, a dialog box will appear:
+
+<img src="https://user-images.githubusercontent.com/990216/29770993-3ed6fcf8-8bb7-11e7-9bbc-01428cb846ba.png" width="50%">
 
 If you point that to a directory that doesn't exist, it will copy the starter project over to that location. Since you don't have any fido/bit-docs Live Style Guides, let it copy over the default project to your desktop (`~/Desktop/livestyleguide`).
 
