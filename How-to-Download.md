@@ -12,7 +12,7 @@ https://nodejs.org/en/download/
 
 You can download `documentCSS.app` here:
 
-https://github.com/fidojs/documentcss-app/releases
+**Download here**: https://github.com/fidojs/documentcss-app/releases
 
 ## Jumping Through the Install Hoops
 
