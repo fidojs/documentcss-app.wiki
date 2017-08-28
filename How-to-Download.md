@@ -14,12 +14,12 @@ When you download `documentCSS-0.2.0.dmg`, you will have to right-click and sele
 
 Once you've installed the app, when you open it a dialog box will appear:
 
-![dialog](https://files.slack.com/files-tmb/T02B04353-F6UEDTDUK-df8eaaf2fe/pasted_image_at_2017_08_28_05_55_am_720.png)
+![dialog](https://user-images.githubusercontent.com/990216/29770993-3ed6fcf8-8bb7-11e7-9bbc-01428cb846ba.png)
 
 If you point that to a directory that doesn't exist, it will copy the starter project over to that location. Since you don't have any fido/bit-docs Live Style Guides, let it copy over the default project to your desktop (`~/Desktop/livestyleguide`).
 
-![full app](https://files.slack.com/files-tmb/T02B04353-F6UEG9X8T-3055707fc2/pasted_image_at_2017_08_28_05_59_am_720.png)
+![full app](https://user-images.githubusercontent.com/990216/29770992-3ed3d3b6-8bb7-11e7-9bca-b19fe6361293.png)
 
 Once everything has finished downloading, the 404 will go away and the app will look like this:
 
-![full app loaded](https://files.slack.com/files-tmb/T02B04353-F6TT06UBA-0a501035dd/pasted_image_at_2017_08_28_06_00_am_720.png)
+![full app loaded](https://user-images.githubusercontent.com/990216/29771037-7af98700-8bb7-11e7-9f2d-949bbdd9f59f.png)
