@@ -16,7 +16,7 @@ Please give `documentCSS.app` a download, and report bugs.
 
 Or build from source: https://github.com/fidojs/documentcss-app#quick-start
 
-## Jumping Through the Install Hoops
+## Jumping Through Download Install Hoops
 
 If you get hit with:
 
