@@ -36,6 +36,8 @@ When you open `documentCSS.app` for the first time, you will get one last nag. C
 
 <img src="https://user-images.githubusercontent.com/990216/29772398-3b6dca72-8bbe-11e7-90e6-89e7cd2b9dd6.png" width="50%">
 
+## Running the App for the First Time
+
 Once you've installed and opened the app, a dialog box will appear:
 
 <img src="https://user-images.githubusercontent.com/990216/29770993-3ed6fcf8-8bb7-11e7-9bbc-01428cb846ba.png" width="50%">
