@@ -62,4 +62,4 @@ When everything has finished downloading, the 404 will go away and the app will 
 
 Future releases will auto-update in the background, so you only need to download `documentCSS.app` once, and it will update automatically in the future. ♻️
 
-Again, **Download here**: https://github.com/fidojs/documentcss-app/releases
+**Download the latest release here**: https://github.com/fidojs/documentcss-app/releases
